@@ -1,0 +1,120 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "projects": "Projects",
+    "services": "Services",
+    "contact": "Contact",
+    "resume": "Resume"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Fares Ahmed",
+    "subtitle": "Full Stack Developer",
+    "typing": [
+      "Full Stack Developer",
+      "React Developer",
+      "Laravel Developer",
+      "Node.js Developer",
+      "PHP Developer",
+      "Problem Solver"
+    ],
+    "viewProjects": "View Projects",
+    "contactMe": "Contact Me",
+    "downloadCV": "Download CV"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I am a passionate Full Stack Developer with experience building modern web applications using React.js, Node.js, PHP, Laravel, MySQL, HTML, CSS, and JavaScript. During my journey at ICT Academy, I worked on real-world projects, assisted students, and developed scalable applications while continuously improving my problem-solving and software engineering skills."
+  },
+  "techStack": {
+    "title": "Tech Stack",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "database": "Database",
+    "tools": "Tools"
+  },
+  "experience": {
+    "title": "Experience",
+    "role": "Assistant Full Stack Developer",
+    "company": "ICT Academy",
+    "description": "Worked closely with instructors and students while contributing to academy projects.",
+    "responsibilities": [
+      "Assisted students",
+      "Developed responsive websites",
+      "Built backend systems",
+      "Database design",
+      "Laravel development",
+      "PHP development",
+      "React interfaces",
+      "API integration",
+      "Performance optimization",
+      "Bug fixing"
+    ]
+  },
+  "projects": {
+    "title": "Featured Project",
+    "projectName": "Devlix AI",
+    "description": "Devlix AI is an AI-powered web application designed with a modern interface and scalable backend architecture. It demonstrates clean UI/UX, responsive layouts, backend integration, authentication, dashboards, and AI-powered functionality.",
+    "features": [
+      "AI Integration",
+      "Authentication",
+      "Dashboard",
+      "REST APIs",
+      "Responsive Design",
+      "Fast Performance",
+      "Modern UI",
+      "Scalable Architecture"
+    ]
+  },
+  "skills": {
+    "title": "Skills"
+  },
+  "timeline": {
+    "title": "Learning Timeline",
+    "items": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PHP",
+      "MySQL",
+      "Node.js",
+      "React.js",
+      "Laravel",
+      "Full Stack Developer"
+    ]
+  },
+  "stats": {
+    "title": "Statistics",
+    "projectsCompleted": "Projects Completed",
+    "technologiesLearned": "Technologies Learned",
+    "linesOfCode": "Lines of Code",
+    "yearsOfLearning": "Years of Learning",
+    "studentsAssisted": "Students Assisted"
+  },
+  "services": {
+    "title": "Services",
+    "items": {
+      "frontend": "Frontend Development",
+      "backend": "Backend Development",
+      "fullstack": "Full Stack Applications",
+      "database": "Database Design",
+      "api": "REST API Development",
+      "responsive": "Responsive Websites",
+      "ui": "UI Implementation"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "emailPlaceholder": "Your Email",
+    "locationPlaceholder": "Your Location",
+    "messagePlaceholder": "Your Message",
+    "send": "Send Message",
+    "copyEmail": "Copy Email"
+  },
+  "footer": {
+    "copyright": "© 2026 Fares Ahmed. All rights reserved. made by Dev fares ahmed"
+  }
+}

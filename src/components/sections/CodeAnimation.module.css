@@ -1,0 +1,81 @@
+.code-section {
+  position: relative;
+  background: var(--color-background);
+}
+
+.window {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #1e1e1e;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+  border: 1px solid #333;
+}
+
+.titlebar {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  background: #2d2d2d;
+  gap: 8px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.dot.red { background: #ff5f56; }
+.dot.yellow { background: #ffbd2e; }
+.dot.green { background: #27c93f; }
+
+.title {
+  margin: 0 auto;
+  color: #858585;
+  font-size: 0.9rem;
+  font-family: 'Inter', sans-serif;
+  transform: translateX(-24px); /* offset for dots */
+}
+
+.terminal {
+  padding: 24px;
+  font-family: 'Fira Code', monospace;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #cccccc;
+  min-height: 400px;
+}
+
+.line {
+  margin-bottom: 8px;
+}
+
+.prompt {
+  color: #27c93f;
+  margin-right: 12px;
+}
+
+.command {
+  color: #ffbd2e;
+}
+
+.output {
+  color: #858585;
+  margin-left: 12px;
+}
+
+.cursor {
+  display: inline-block;
+  width: 10px;
+  height: 18px;
+  background: #fff;
+  vertical-align: middle;
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
