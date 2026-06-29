@@ -9,7 +9,7 @@ export default function Contact() {
   const { t } = useTranslation();
   const [copied, setCopied] = useState(false);
 
-  const email = "faresahmed@example.com";
+  const email = "faresahmedsaberhamed@gmail.com";
 
   const handleCopy = () => {
     navigator.clipboard.writeText(email);
