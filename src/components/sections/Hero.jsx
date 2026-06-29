@@ -28,8 +28,6 @@ export default function Hero() {
 
   return (
     <section id="home" className={styles.hero}>
-      <div className={styles['grid-bg']} />
-      
       {/* Animated Blobs */}
       <motion.div 
         className={`blob ${styles['blob-1']}`}
