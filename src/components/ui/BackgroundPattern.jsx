@@ -35,7 +35,7 @@ const LightWrapper = styled.div`
     min-height: 100%;
     width: 100%;
     position: relative;
-    background-color: var(--color-background);
+    background-color: #f8fafc;
   }
 
   .grid-background {
