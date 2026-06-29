@@ -19,11 +19,14 @@ function App() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    // All initialization code goes HERE
+    console.log("App initialized");
+    
     const timer = setTimeout(() => {
       setLoading(false);
     }, 2000);
     return () => clearTimeout(timer);
-  }, []);
+  }, []); // ← IMPORTANT: Empty array for one-time load
 
   if (loading) {
     return <Loader />;
